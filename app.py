@@ -7,14 +7,9 @@ import re
 import webbrowser
 import threading
 import zipfile
-from docx2pdf import convert
 from generate_word import create_full_word_resume
+from resume_export import export_one_page
 from ai_agent import generate_tailored_summary, refine_tailored_summary
-
-try:
-    import pythoncom
-except ImportError:
-    pass
 
 app = Flask(__name__)
 
@@ -431,11 +426,6 @@ def home():
 
 @app.route('/generate_general', methods=['POST'])
 def generate_general():
-    try:
-        pythoncom.CoInitialize()
-    except Exception:
-        pass
-        
     lang = request.form.get('lang', 'he')
     active_master_file = get_master_file(lang)
     
@@ -444,10 +434,7 @@ def generate_general():
     output_zip = os.path.join(OUTPUT_DIR, "Resume_General_Files.zip")
     
     create_full_word_resume(active_master_file, output_docx)
-    try:
-        convert(output_docx, output_pdf)
-    except Exception as e:
-        print("PDF Error:", e)
+    export_one_page(output_docx, output_pdf)
         
     package_files(output_zip, output_docx, output_pdf)
     return send_file(output_zip, as_attachment=True, max_age=0)
@@ -518,11 +505,6 @@ def refine_summary():
 
 @app.route('/download_tailored', methods=['POST'])
 def download_tailored():
-    try:
-        pythoncom.CoInitialize()
-    except Exception:
-        pass
-
     lang = request.form.get('lang', 'he')
     role = request.form.get('role', 'Tailored')
     tailored_json = os.path.join(OUTPUT_DIR, f"tailored_resume_{lang}.json")
@@ -549,20 +531,11 @@ def download_tailored():
     output_pdf = os.path.join(OUTPUT_DIR, "Resume_Tailored.pdf")
     zip_path = os.path.join(OUTPUT_DIR, f"Resume_{safe_role}_Files.zip")
     
-    try:
-        create_full_word_resume(tailored_json, output_docx)
-        try:
-            convert(output_docx, output_pdf)
-        except Exception as e:
-            print("PDF Conversion Warning:", e)
-            
-        package_files(zip_path, output_docx, output_pdf)
-        return send_file(zip_path, as_attachment=True, max_age=0)
-    finally:
-        try:
-            pythoncom.CoUninitialize()
-        except Exception:
-            pass
+    create_full_word_resume(tailored_json, output_docx)
+    export_one_page(output_docx, output_pdf)
+
+    package_files(zip_path, output_docx, output_pdf)
+    return send_file(zip_path, as_attachment=True, max_age=0)
 
 @app.route('/edit_resume', methods=['POST'])
 def edit_resume():

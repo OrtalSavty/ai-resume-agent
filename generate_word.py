@@ -203,6 +203,24 @@ def create_full_word_resume(json_filepath, output_filepath):
                     if note.strip():
                         add_bullet_point(doc, note, is_hebrew)
 
+    #  ניסיון ושירות צבאי
+    if 'experience' in data:
+        add_tnr_heading(doc, t_exp)
+        for exp in data['experience']:
+            if "Military Service |" in exp['company']:
+                add_tnr_heading(doc, t_mil, space_before=4)
+                company_name = exp['company'].replace("Military Service | ", "")
+                p = doc.add_paragraph()
+                add_tnr_run(p, f"{company_name} | {exp['role']} ", bold=True)
+                add_tnr_run(p, f"{exp['years']}")
+            else:
+                p = doc.add_paragraph()
+                add_tnr_run(p, f"{exp['company']} | {exp['role']} ", bold=True)
+                add_tnr_run(p, f"{exp['years']}")
+
+            for bullet in exp['bullets']:
+                add_bullet_point(doc, bullet, is_hebrew)
+
     #  מיומנויות
     if 'skills' in data:
         add_tnr_heading(doc, t_skills)
@@ -247,24 +265,6 @@ def create_full_word_resume(json_filepath, output_filepath):
                         clean_part = part.strip().rstrip('.')
                         if clean_part:
                             add_bullet_point(doc, clean_part, is_hebrew)
-
-    #  ניסיון ושירות צבאי
-    if 'experience' in data:
-        add_tnr_heading(doc, t_exp)
-        for exp in data['experience']:
-            if "Military Service |" in exp['company']:
-                add_tnr_heading(doc, t_mil, space_before=4)
-                company_name = exp['company'].replace("Military Service | ", "")
-                p = doc.add_paragraph()
-                add_tnr_run(p, f"{company_name} | {exp['role']} ", bold=True)
-                add_tnr_run(p, f"{exp['years']}")
-            else:
-                p = doc.add_paragraph()
-                add_tnr_run(p, f"{exp['company']} | {exp['role']} ", bold=True)
-                add_tnr_run(p, f"{exp['years']}")
-
-            for bullet in exp['bullets']:
-                add_bullet_point(doc, bullet, is_hebrew)
 
     #  התנדבות
     if 'volunteering' in data:

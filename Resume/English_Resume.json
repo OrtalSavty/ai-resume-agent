@@ -6,40 +6,66 @@
     "linkedin": "https://www.linkedin.com/in/ortal-savty",
     "github": "https://github.com/OrtalSavty"
   },
-  "professional_summary": "Honor student (GPA: 90) in third year of Information Systems B.Sc, with ~1 year remaining (expected graduation: October 2027).\nA tech enthusiast with a strong business orientation, offering hands-on experience in CRM system operations. Fast and independent learner with ability to master new technologies. Available for student positions 3 days per week.",
+  "professional_summary": "Third-year B.Sc. student in Information Systems (GPA: 90), with a certificate of academic excellence and expected graduation in August 2027. Hands-on experience in business process automation, data analysis, process improvement and AI solutions. Combines analytical thinking, business understanding and technical skills with the ability to learn independently. Available for full-time employment.",
   "education": [
     {
       "institution": "Yezreel Valley College",
       "degree": "B.Sc. in Information Systems (GPA: 90)",
       "years": "2024-Present",
-      "notes": "Receiving a certificate of excellence for the first year of study. Relevant Courses: Data Structures and Algorithms (90), Introduction to Computer Science in Python (96), Introduction to Databases (95), Statistics (100), Statistical Learning, Computer Communication, Analysis and Characterization of Information Systems, Machine Learning (94), Internet Technology, Systems Architecture (100)"
+      "notes": "Awarded a certificate of academic excellence for the first year of study. Relevant coursework: Information Systems Analysis and Design, Data Structures and Algorithms (90), Introduction to Computer Science - Python (96), Introduction to Databases (95), Statistics (100), Systems Architecture (100), Machine Learning (94), Statistical Learning, Computer Networks and Internet Technology. Current coursework: AI Agents, Software Quality Assurance, Software Project Management, Information Security and Cybersecurity Management, Information Systems Development Methodologies."
     },
     {
       "institution": "Yezreel Valley College",
-      "degree": "Pre-Academic Program (GPA:96)",
+      "degree": "Pre-Academic Program (GPA: 96)",
       "years": "2023-2024",
-      "notes": "Graduated with honors for academic excellence"
+      "notes": "Completed the pre-academic program with honors."
+    }
+  ],
+  "experience": [
+    {
+      "company": "Rozen - Insurance Agency",
+      "role": "Information Systems and Business Automation Intern",
+      "years": "2026-Present",
+      "bullets": [
+        "Analyze business processes, identify opportunities for improvement and translate business requirements into technical solutions.",
+        "Developed Excel and VBA automations for customer data processing, filtering based on business criteria, duplicate removal and reporting, reducing customer list preparation time from approximately 40 minutes to 3 minutes or less.",
+        "Develop and improve Power BI dashboards, create business KPIs and interactive filters, and make data accessible to support decision-making."
+      ]
+    },
+    {
+      "company": "\"Holis Curtains\"",
+      "role": "Product and User Support Representative",
+      "years": "2022-2023",
+      "bullets": [
+        "Requirements analysis: translated customer needs and bridged the gap between users and the system.",
+        "System operations: managed data and processes in CRM systems (Tranzila, Bosonova) and used Excel for reporting and data analysis."
+      ]
+    },
+    {
+      "company": "Military Service | IDF - Israeli Air Force",
+      "role": "Tool and Equipment Coordinator (First-Line Maintenance)",
+      "years": "2020-2022",
+      "bullets": [
+        "Managed sensitive equipment and inventory in a role requiring precision and a high level of responsibility.",
+        "Performed technical tasks under pressure while meeting tight deadlines."
+      ]
     }
   ],
   "skills": {
     "programming_languages": [
-      "Python",
-      "Java",
-      "(OOP)",
-      "SQL"
+      "Python, Java, VBA, JavaScript, HTML, CSS, OOP"
     ],
     "data_analysis": [
-      "theoretical knowledge in statistics, statistical machine learning, Excel (full proficiency, formulas, VLOOKUP, Pivot Tables)"
+      "SQL, Power BI (DAX), Advanced Excel (Pivot Tables, VLOOKUP), Statistical Analysis"
     ],
     "tools": [
-      "Prototyping with Axure (Good proficiency)",
-      "CSS",
-      "HTML",
-      "JS",
-      "Power BI"
+      "Requirements Analysis, Systems Analysis and Design, Business Process Modeling, Prototyping with Axure",
+      "CRM Systems (Tranzila, Bosonova), Git/GitHub"
     ],
     "software_development_and_ai": [
-      "Software Architecture, Gemini AI Model Integration (Python)"
+      "REST API Integration, AI Agents, LangGraph, LLMs, Prompt Engineering, Machine Learning",
+      "Test Case Design, Unit Testing, JUnit",
+      "Analytical Thinking, Problem Solving, Independent Learning, Interpersonal Communication, Documentation"
     ],
     "languages": [
       "Hebrew - Native",
@@ -48,48 +74,20 @@
   },
   "projects": [
     {
-      "name": "Stock Comparison System",
-      "description": "Developed a full-stack web app for real-time stock tracking, integrating the Yahoo Finance API\n Implemented a layered architecture using Java (Servlets, Tomcat), SQLite, and a JS/HTML/CSS frontend"
+      "name": "JobMatch AI | Intelligent Job Matching System - Capstone Project (In Progress)",
+      "description": "Designing and developing an AI-based system for collecting, filtering and matching job opportunities for students and graduates. Built a working prototype integrating external APIs, data processing and quality checks. Personalized job and resume matching is planned for a later stage."
     },
     {
-      "name": "Personal Financial Management System (Object Oriented Programming)",
-      "description": "Development of a personal financial management system (OOP), utilizing visualization and report via Python\nTools and methodology: Clean architecture using Git for version management"
+      "name": "DevTeam AI | AI Agent for Software Development Teams (In Progress)",
+      "description": "Designing and developing an AI agent for task management and workload allocation using LangGraph and LLMs. Planning GitHub integration, requirements decomposition and human approval for agent actions."
     },
     {
-      "name": "AI Resume Management & Tailoring System",
-      "description": "Developed a web application for managing resumes and dynamically tailoring content to specific job descriptions using LLMs.\r\nBuilt a real-time UI to edit and refine summaries with AI, alongside automated generation and export of styled Word and PDF documents"
+      "name": "AI Resume Management and Tailoring System | Independent Project",
+      "description": "Developed a web application for managing resumes and tailoring them to job requirements using LLMs. Built an AI-assisted content editing interface and automated export of formatted Word and PDF documents."
     },
     {
-      "name": "Data Analysis & Machine Learning Projects - 1. Telecom Customer Churn",
-      "description": "Built a predictive model (81% accuracy) that identifies customers at risk of churn to enable the company to execute effective retention actions. The process included data processing using SQL"
-    },
-    {
-      "name": "2. Israel Real Estate Prices",
-      "description": "Developed a linear regression model for objective property valuation based on thousands of Tax Authority transactions, alongside designing a comprehensive Power BI dashboard for geographic segmentation and identifying positive market momentum"
-    },
-    {
-      "name": "3. Academic Productivity",
-      "description": "Trained a Random Forest model (~90% accuracy) that predicts academic impairment in students based on screen time and a procrastination index"
-    }
-  ],
-  "experience": [
-    {
-      "company": "\"Holis Curtains\"",
-      "role": "Customer Service Representative",
-      "years": "2022-2023",
-      "bullets": [
-        "Analyzed website user experience to optimize purchasing processes and resolve customer needs on the digital platform",
-        "Utilized CRM systems (Tranzila, bosonova) for organizational management and Excel for data analysis and reporting"
-      ]
-    },
-    {
-      "company": "Military Service | IDF - Israeli Air Force",
-      "role": "Technician (Tier A) & Tool Manager",
-      "years": "2020-2022",
-      "bullets": [
-        "Managed sensitive equipment, performed tasks under pressure and met strict deadlines",
-        "Developed technical skills, precision and time management"
-      ]
+      "name": "Machine Learning, Data Analysis and BI Projects",
+      "description": "Telecom Customer Churn: Developed a predictive model with 81% accuracy to identify customers at risk of churn, using SQL for data processing.\nIsrael Real Estate Prices: Developed a linear regression model to estimate property prices using thousands of Israel Tax Authority transactions and built a Power BI dashboard for market trend analysis and geographic segmentation.\nAcademic Productivity: Developed a Random Forest model with approximately 90% accuracy to predict negative academic outcomes based on screen time and procrastination metrics."
     }
   ],
   "volunteering": [
@@ -98,8 +96,8 @@
       "role": "Academic and Personal Mentor",
       "years": "2024-2026",
       "bullets": [
-        "Mentored a female preparatory program student and a female first-year undergraduate student, providing close assistance with homework, academic assignments, and emotional support",
-        "Cultivated independent learning skills, guided effective time management, and created structured study schedules for exam periods"
+        "Mentored a preparatory program student and a first-year undergraduate student, providing close assistance with homework and academic assignments as well as emotional support.",
+        "Helped students develop independent learning skills, manage their time effectively and create structured study schedules for exam periods."
       ]
     }
   ]
